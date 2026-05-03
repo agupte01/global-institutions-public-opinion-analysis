@@ -47,3 +47,14 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# macOS
+.DS_Store
+
+# Large data files
+*.rdata
+*.Rdata
+*.RData
+
+# Node / misc
+node_modules/
